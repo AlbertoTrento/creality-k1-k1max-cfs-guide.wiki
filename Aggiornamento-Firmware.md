@@ -1,49 +1,33 @@
-> 🧭 **Parte della Guida Premium Creality K1 / K1 Max**  
-> 🔗 Torna alla [Home](Home) — Naviga tramite la sidebar a sinistra
-
-
-# Aggiornamento Firmware tramite USB – Creality K1 / K1 Max
-
+⬆️ Aggiornamento Firmware
+🔄 Aggiornamento Firmware tramite USB – Creality K1 / K1 Max
 Segui la sezione “Reset impostazioni di fabbrica” per ripristinare le impostazioni predefinite prima di installare o aggiornare il firmware.
 
----
+📥 Procedura di aggiornamento
+Inserisci una chiavetta USB nel computer.
 
-## Procedura di aggiornamento
+Formattala in FAT32 con dimensione di allocazione 4096 (oppure exFAT se la tua chiavetta lo richiede).
 
-1. Inserisci una chiavetta USB nel computer.
+Copia il file firmware .img nella radice della chiavetta USB.
 
-2. Formattala in **FAT32** con dimensione di allocazione **4096**  
-   (oppure **exFAT** se la tua chiavetta lo richiede).
+Rimuovi la chiavetta dal computer.
 
-3. Copia il file firmware **.img** nella **radice** della chiavetta USB.
+Accendi la stampante.
 
-4. Rimuovi la chiavetta dal computer.
+Quando sei sulla schermata principale, collega la chiavetta USB alla porta frontale della stampante.
 
-5. Accendi la stampante.
+Dovrebbe apparire un popup che indica che è disponibile un nuovo aggiornamento.
 
-6. Quando sei sulla schermata principale, collega la chiavetta USB alla porta frontale della stampante.
+Premi per confermare e attendi il completamento dell’aggiornamento.
 
-7. Dovrebbe apparire un popup che indica che è disponibile un nuovo aggiornamento.
+Al termine, la stampante si riavvierà automaticamente.
 
-8. Premi per confermare e attendi il completamento dell’aggiornamento.
+Una volta tornata alla schermata principale, puoi rimuovere la chiavetta USB.
 
-9. Al termine, la stampante si riavvierà automaticamente.
-
-10. Una volta tornata alla schermata principale, puoi rimuovere la chiavetta USB.
-
----
-
-## Dopo l’aggiornamento
-
-- Esegui un nuovo **Self-check** andando in:  
-  **Settings → Self-check**
+🔧 Dopo l’aggiornamento
+Esegui un nuovo Self-check andando in:
+Settings → Self-check
 
 oppure
 
-- Collega nuovamente la stampante alla rete ed esegui l’aggiornamento dallo schermo della stampante.
-
----
-
-📘 **Guida Premium Creality K1 / K1 Max**  
-✏️ Documentazione aggiornata — Contribuisci tramite GitHub  
+Collega nuovamente la stampante alla rete ed esegui l’aggiornamento dallo schermo della stampante.
 
