@@ -2,6 +2,11 @@
 🔄 Aggiornamento Firmware tramite USB – Creality K1 / K1 Max
 Segui la sezione “Reset impostazioni di fabbrica” per ripristinare le impostazioni predefinite prima di installare o aggiornare il firmware.
 
+🔗 Download del Firmware
+Puoi scaricare il firmware da questo link:
+
+https://www.crealitycloud.com/downloads/firmware/flagship-series/k2-se
+
 📥 Procedura di aggiornamento
 Inserisci una chiavetta USB nel computer.
 
