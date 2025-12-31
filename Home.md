@@ -1,39 +1,21 @@
-# 🚀 **Guida Premium Creality K1 / K1 Max**
-
-Benvenuto nella documentazione avanzata dedicata alla Creality K1 / K1 Max.  
-Questa guida è progettata per offrire un'esperienza chiara, professionale e completa, con procedure tecniche affidabili e una struttura moderna.
-
-# 🧭 Navigazione Rapida
-
----
-
-### 🔐 **Accesso e Reset**
-➡️ [[Accesso SSH]]  
-➡️ [[Reset dalla Connessione]]  
-➡️ [[Reset di Fabbrica]]
-
----
-
-### 🛠 **Firmware e Modifiche**
-➡️ [[Aggiornamento Firmware]]  
-➡️ [[Entware]]  
-➡️ [[Installazione Helper Script]]
-
----
-
-### 📄 **Informazioni Finali**
-➡️ [[Note Finali]]
-
----
-
-### 🧩 **Strumenti**
-➡️ [[Template-pagina]]  
-➡️ [[Header & Footer]]
-
-
-
-> 🧭 **Parte della Guida Premium Creality K1 / K1 Max**  
-> 🔗 Torna alla [Home](Home) — Naviga tramite la sidebar a sinistra
+> ## 🧭 Navigazione Rapida — Tech Panel
+> 
+> ### 🛡️ Accesso & Reset
+> 🔷 [[Accesso SSH]]  
+> 🔶 [[Reset dalla Connessione]]  
+> 🔸 [[Reset di Fabbrica]]
+> 
+> ### ⚙️ Firmware & Modifiche
+> 🟣 [[Aggiornamento Firmware]]  
+> 🟤 [[Entware]]  
+> 🟡 [[Installazione Helper Script]]
+> 
+> ### 📘 Info Finali
+> 🔳 [[Note Finali]]
+> 
+> ### 🧩 Strumenti
+> 🔲 [[Template-pagina]]  
+> 🔳 [[Header & Footer]]
 
 
 
@@ -71,14 +53,6 @@ Note, consigli e informazioni utili per mantenere la stampante efficiente.
 
 ---
 
-## 🧭 Navigazione Rapida
-
-- 🔌 **[Accesso SSH](Accesso-SSH)**  
-- ♻️ **[Reset dalla Connessione](Reset-dalla-Connessione)**  
-- ⬆️ **[Aggiornamento Firmware](Aggiornamento-Firmware)**  
-- 📦 **[Entware](Entware)**  
-- 🧩 **[Installazione Helper Script](Installazione-Helper-Script)**  
-- 📝 **[Note Finali](Note-Finali)**  
 
 
 ---
