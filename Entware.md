@@ -65,7 +65,9 @@ export PATH=/opt/bin:/opt/sbin:$PATH
 ### 4. Aggiorna e installa GIT
 
 opkg update
+
 opkg install git-http
+
 opkg install git  # (Optional, if git is missing)
 
 
