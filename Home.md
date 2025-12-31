@@ -1,3 +1,8 @@
+> 🧭 **Parte della Guida Premium Creality K1 / K1 Max**  
+> 🔗 Torna alla [Home](Home) — Naviga tramite la sidebar a sinistra
+
+
+
 # 🚀 **Guida Premium Creality K1 / K1 Max**
 
 Benvenuto nella documentazione avanzata dedicata alla Creality K1 / K1 Max.  
@@ -63,3 +68,10 @@ Se vuoi migliorare la guida, puoi proporre modifiche tramite GitHub.
 # 📬 **Supporto**
 
 Per dubbi o problemi, puoi aprire una issue nel repository o contattare la community.
+
+
+---
+
+📘 **Guida Premium Creality K1 / K1 Max**  
+✏️ Documentazione aggiornata — Contribuisci tramite GitHub  
+
