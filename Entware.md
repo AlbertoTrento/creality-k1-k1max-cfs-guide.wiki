@@ -1,0 +1,50 @@
+Ripristino dei diritti di accesso root
+Prima di tutto dopo il reset e l'aggiornamento bisogna ripristinare i diritti di accesso come root della stampante.
+
+Sull'interfaccia dello schermo, vai su:
+
+Settings → Root account information
+
+Esamina attentamente la clausola di non responsabilità, seleziona la casella dell'accordo, aspetta 30 secondi e clicca sul pulsante:
+
+OK
+
+L'accesso root è ora abilitato, puoi cliccare sul pulsante:
+
+OK
+
+Ora puoi connetterti a SSH (la guida è disponibile qui) con:
+
+Utente: root
+Password: creality_2023
+
+Installazione manuale di Git
+Git sembra essere rotto sul firmware del kit di aggiornamento CFS della serie K1 e di conseguenza dovrai installarlo manualmente come segue.
+
+1. SSH nella macchina
+Accedi alla stampante tramite SSH.
+
+2. Installa Entware
+
+wget http://bin.entware.net/mipselsf-k3.4/installer/generic.sh -O - | sh
+
+3. Aggiungi Entware al tuo percorso
+
+export PATH=/opt/bin:/opt/sbin:$PATH
+
+4. Aggiorna e installa Git
+
+opkg update
+opkg install git-http
+opkg install git  # (Optional, if git is missing)
+
+5. Patch di nuova installazione di Git nella cartella usr/bin
+
+mv /usr/bin/git /usr/bin/git.bak
+ln -s /opt/bin/git /usr/bin/git
+
+
+Ora Git verrà installato e lo script Helper potrà essere clonato da Git sulla tua stampante secondo la Wiki.
+
+
+
