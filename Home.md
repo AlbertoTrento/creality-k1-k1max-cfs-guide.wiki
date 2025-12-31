@@ -1,6 +1,3 @@
-> 🌐 Language / Lingua  
-> 🇮🇹 [Italiano](./Home)  
-> 🇬🇧 [English](./en/Home)
 
 
 
