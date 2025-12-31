@@ -1,3 +1,25 @@
+> ## 🧭 Navigazione Rapida — Tech Panel
+> 
+> ### 🛡️ Accesso & Reset
+> 🔷 [[Accesso SSH]]  
+> 🔶 [[Reset dalla Connessione]]  
+> 🔸 [[Reset di Fabbrica]]
+> 
+> ### ⚙️ Firmware & Modifiche
+> 🟣 [[Aggiornamento Firmware]]  
+> 🟤 [[Entware]]  
+> 🟡 [[Installazione Helper Script]]
+> 
+> ### 📘 Info Finali
+> 🔳 [[Note Finali]]
+> 
+> ### 🧩 Strumenti
+> 🔲 [[Template-pagina]]  
+> 🔳 [[Header & Footer]]
+
+
+
+
 🔄 Reset della connessione SSH
 🔌 Connessione SSH
 Connettiti a SSH (la guida è disponibile qui).
