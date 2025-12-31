@@ -5,7 +5,8 @@ Segui la sezione “Reset impostazioni di fabbrica” per ripristinare le impost
 📥 Procedura di aggiornamento
 Inserisci una chiavetta USB nel computer.
 
-Formattala in FAT32 con dimensione di allocazione 4096 (oppure exFAT se la tua chiavetta lo richiede).
+Formattala in FAT32 con dimensione di allocazione 4096  
+(oppure exFAT se la tua chiavetta lo richiede).
 
 Copia il file firmware .img nella radice della chiavetta USB.
 
@@ -30,4 +31,3 @@ Settings → Self-check
 oppure
 
 Collega nuovamente la stampante alla rete ed esegui l’aggiornamento dallo schermo della stampante.
-
