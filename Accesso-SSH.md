@@ -85,10 +85,24 @@ reboot        # riavvia la stampante
 
 ---
 
-📘 **Guida Premium Creality K1 / K1 Max**  
-✏️ Documentazione aggiornata — Contribuisci tramite GitHub  
-
-
+> ## 🧭 Navigazione Rapida — Tech Panel
+> 
+> ### 🛡️ Accesso & Reset
+> 🔷 [[Accesso SSH]]  
+> 🔶 [[Reset dalla Connessione]]  
+> 🔸 [[Reset di Fabbrica]]
+> 
+> ### ⚙️ Firmware & Modifiche
+> 🟣 [[Aggiornamento Firmware]]  
+> 🟤 [[Entware]]  
+> 🟡 [[Installazione Helper Script]]
+> 
+> ### 📘 Info Finali
+> 🔳 [[Note Finali]]
+> 
+> ### 🧩 Strumenti
+> 🔲 [[Template-pagina]]  
+> 🔳 [[Header & Footer]]
 
 
 
