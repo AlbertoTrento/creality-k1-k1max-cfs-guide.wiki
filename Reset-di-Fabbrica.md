@@ -1,0 +1,29 @@
+# Reset dalla Connessione – Creality K1 / K1 Max
+
+Questa procedura esegue un reset completo tramite SSH, eliminando anche i residui che il normale reset dal display non rimuove.  
+È particolarmente utile prima di eseguire nuovamente il root e reinstallare l’Helper Script, per evitare errori dovuti a file o configurazioni rimaste dal sistema precedente.
+
+---
+
+## 1. Connettersi a SSH
+
+Accedere alla stampante tramite SSH.
+
+---
+
+## 2. Eseguire il reset completo
+
+Inserire il seguente comando:  echo "all" | nc -U /var/run/wipe.sock
+
+
+---
+
+## 3. Perché usare questo reset
+
+- Il reset dal display funziona, ma può lasciare alcuni residui nel sistema.
+- Questi residui possono causare problemi durante:
+  - la procedura di root
+  - la reinstallazione dell’Helper Script
+- Il comando sopra esegue una pulizia più completa, riducendo il rischio di errori.
+
+
