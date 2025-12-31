@@ -22,12 +22,12 @@
   * USB
   * Formattazione
   * Self-check
-* [🧩 Installazione Helper Script](Installazione-Helper-Script)
-  * Installazione
-  * Fix errori
 * [📦 Entware](Entware)
   * Installazione
   * Pacchetti utili
+* [🧩 Installazione Helper Script](Installazione-Helper-Script)
+  * Installazione
+  * Fix errori
 
 ---
 
