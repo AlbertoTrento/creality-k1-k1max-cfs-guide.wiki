@@ -40,14 +40,15 @@ Note, consigli e informazioni utili per mantenere la stampante efficiente.
 
 ---
 
-# 🧭 **Navigazione Rapida**
+## 🧭 Navigazione Rapida
 
 - 🔌 **[Accesso SSH](Accesso-SSH)**  
 - ♻️ **[Reset dalla Connessione](Reset-dalla-Connessione)**  
 - ⬆️ **[Aggiornamento Firmware](Aggiornamento-Firmware)**  
-- 🧩 **[Installazione Helper Script](Installazione-Helper-Script)**  
 - 📦 **[Entware](Entware)**  
+- 🧩 **[Installazione Helper Script](Installazione-Helper-Script)**  
 - 📝 **[Note Finali](Note-Finali)**  
+
 
 ---
 
