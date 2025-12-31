@@ -33,3 +33,22 @@ git config --global http.sslVerify false
 
 Inoltre, assicurati che la data e l'ora del sistema siano corrette.  
 Vedi la sezione **Modifica Data e ora**.
+
+> ## 🧭 Navigazione Rapida — Tech Panel
+> 
+> ### 🛡️ Accesso & Reset
+> 🔷 [[Accesso SSH]]  
+> 🔶 [[Reset dalla Connessione]]  
+> 🔸 [[Reset di Fabbrica]]
+> 
+> ### ⚙️ Firmware & Modifiche
+> 🟣 [[Aggiornamento Firmware]]  
+> 🟤 [[Entware]]  
+> 🟡 [[Installazione Helper Script]]
+> 
+> ### 📘 Info Finali
+> 🔳 [[Note Finali]]
+> 
+> ### 🧩 Strumenti
+> 🔲 [[Template-pagina]]  
+> 🔳 [[Header & Footer]]
