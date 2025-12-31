@@ -1,3 +1,19 @@
+# 🧭 Navigazione Rapida
+
+## 🔐 Accesso e Reset
+- [[Accesso SSH]]
+- [[Reset dalla Connessione]]
+- [[Reset di Fabbrica]]
+
+## 🛠 Firmware e Modifiche
+- [[Aggiornamento Firmware]]
+- [[Entware]]
+- [[Installazione Helper Script]]
+
+## 🌼 Template
+- [[Template-pagina]]
+
+
 > 🧭 **Parte della Guida Premium Creality K1 / K1 Max**  
 > 🔗 Torna alla [Home](Home) — Naviga tramite la sidebar a sinistra
 
