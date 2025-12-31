@@ -1,3 +1,9 @@
+> 🌐 Language / Lingua  
+> 🇮🇹 [Italiano](./Home)  
+> 🇬🇧 [English](./en/Home)
+
+
+
 > ## 🧭 Navigazione Rapida — Tech Panel
 > 
 > ### 🛡️ Accesso & Reset
