@@ -1,3 +1,25 @@
+> ## 🧭 Navigazione Rapida — Tech Panel
+> 
+> ### 🛡️ Accesso & Reset
+> 🔷 [[Accesso SSH]]  
+> 🔶 [[Reset dalla Connessione]]  
+> 🔸 [[Reset di Fabbrica]]
+> 
+> ### ⚙️ Firmware & Modifiche
+> 🟣 [[Aggiornamento Firmware]]  
+> 🟤 [[Entware]]  
+> 🟡 [[Installazione Helper Script]]
+> 
+> ### 📘 Info Finali
+> 🔳 [[Note Finali]]
+> 
+> ### 🧩 Strumenti
+> 🔲 [[Template-pagina]]  
+> 🔳 [[Header & Footer]]
+
+
+
+
 ⬆️ Aggiornamento Firmware
 🔄 Aggiornamento Firmware tramite USB – Creality K1 / K1 Max
 Segui la sezione “Reset impostazioni di fabbrica” per ripristinare le impostazioni predefinite prima di installare o aggiornare il firmware.
