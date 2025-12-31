@@ -3,7 +3,7 @@
 
 
 
-# Accesso SSH alla Creality K1 / K1 Max (con MobaXterm)
+# Accesso SSH alla Creality K1 / K1C / K1 Max (con MobaXterm)
 
 Questa guida spiega come accedere alla stampante tramite SSH usando MobaXterm, in modo semplice e veloce.
 
