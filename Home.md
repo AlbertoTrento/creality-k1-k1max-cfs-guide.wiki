@@ -14,7 +14,7 @@ Questa guida è progettata per offrire un'esperienza chiara, professionale e com
 
 | Stato | Versione | Compatibilità |
 |-------|----------|----------------|
-| 🟢 Attiva | 1.0 | K1 / K1 Max |
+| 🟢 Attiva | 1.0 | K1 / K1C / K1 Max |
 
 ---
 
