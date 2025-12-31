@@ -1,3 +1,8 @@
+# 🚀 **Guida Premium Creality K1 / K1 Max**
+
+Benvenuto nella documentazione avanzata dedicata alla Creality K1 / K1 Max.  
+Questa guida è progettata per offrire un'esperienza chiara, professionale e completa, con procedure tecniche affidabili e una struttura moderna.
+
 # 🧭 Navigazione Rapida
 
 ---
@@ -32,10 +37,7 @@
 
 
 
-# 🚀 **Guida Premium Creality K1 / K1 Max**
 
-Benvenuto nella documentazione avanzata dedicata alla Creality K1 / K1 Max.  
-Questa guida è progettata per offrire un'esperienza chiara, professionale e completa, con procedure tecniche affidabili e una struttura moderna.
 
 ---
 
