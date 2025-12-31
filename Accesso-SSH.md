@@ -1,6 +1,21 @@
-> 🧭 **Parte della Guida Premium Creality K1 / K1 Max**  
-> 🔗 Torna alla [Home](Home) — Naviga tramite la sidebar a sinistra
-
+> ## 🧭 Navigazione Rapida — Tech Panel
+> 
+> ### 🛡️ Accesso & Reset
+> 🔷 [[Accesso SSH]]  
+> 🔶 [[Reset dalla Connessione]]  
+> 🔸 [[Reset di Fabbrica]]
+> 
+> ### ⚙️ Firmware & Modifiche
+> 🟣 [[Aggiornamento Firmware]]  
+> 🟤 [[Entware]]  
+> 🟡 [[Installazione Helper Script]]
+> 
+> ### 📘 Info Finali
+> 🔳 [[Note Finali]]
+> 
+> ### 🧩 Strumenti
+> 🔲 [[Template-pagina]]  
+> 🔳 [[Header & Footer]]
 
 
 # Accesso SSH alla Creality K1 / K1C / K1 Max (con MobaXterm)
@@ -84,26 +99,3 @@ reboot        # riavvia la stampante
 
 
 ---
-
-> ## 🧭 Navigazione Rapida — Tech Panel
-> 
-> ### 🛡️ Accesso & Reset
-> 🔷 [[Accesso SSH]]  
-> 🔶 [[Reset dalla Connessione]]  
-> 🔸 [[Reset di Fabbrica]]
-> 
-> ### ⚙️ Firmware & Modifiche
-> 🟣 [[Aggiornamento Firmware]]  
-> 🟤 [[Entware]]  
-> 🟡 [[Installazione Helper Script]]
-> 
-> ### 📘 Info Finali
-> 🔳 [[Note Finali]]
-> 
-> ### 🧩 Strumenti
-> 🔲 [[Template-pagina]]  
-> 🔳 [[Header & Footer]]
-
-
-
-
