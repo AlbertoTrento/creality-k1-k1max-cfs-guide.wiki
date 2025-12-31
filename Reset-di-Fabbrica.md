@@ -1,3 +1,25 @@
+> ## 🧭 Navigazione Rapida — Tech Panel
+> 
+> ### 🛡️ Accesso & Reset
+> 🔷 [[Accesso SSH]]  
+> 🔶 [[Reset dalla Connessione]]  
+> 🔸 [[Reset di Fabbrica]]
+> 
+> ### ⚙️ Firmware & Modifiche
+> 🟣 [[Aggiornamento Firmware]]  
+> 🟤 [[Entware]]  
+> 🟡 [[Installazione Helper Script]]
+> 
+> ### 📘 Info Finali
+> 🔳 [[Note Finali]]
+> 
+> ### 🧩 Strumenti
+> 🔲 [[Template-pagina]]  
+> 🔳 [[Header & Footer]]
+
+
+
+
 # Reset dalla Connessione – Creality K1 / K1 Max
 
 Questa procedura esegue un reset completo tramite SSH, eliminando anche i residui che il normale reset dal display non rimuove.  
