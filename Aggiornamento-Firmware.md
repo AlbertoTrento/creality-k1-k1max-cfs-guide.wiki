@@ -1,3 +1,7 @@
+> 🧭 **Parte della Guida Premium Creality K1 / K1 Max**  
+> 🔗 Torna alla [Home](Home) — Naviga tramite la sidebar a sinistra
+
+
 # Aggiornamento Firmware tramite USB – Creality K1 / K1 Max
 
 Segui la sezione “Reset impostazioni di fabbrica” per ripristinare le impostazioni predefinite prima di installare o aggiornare il firmware.
@@ -37,3 +41,9 @@ Segui la sezione “Reset impostazioni di fabbrica” per ripristinare le impost
 oppure
 
 - Collega nuovamente la stampante alla rete ed esegui l’aggiornamento dallo schermo della stampante.
+
+---
+
+📘 **Guida Premium Creality K1 / K1 Max**  
+✏️ Documentazione aggiornata — Contribuisci tramite GitHub  
+
