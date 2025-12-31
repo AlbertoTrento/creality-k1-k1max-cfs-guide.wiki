@@ -1,3 +1,8 @@
+> 🧭 **Parte della Guida Premium Creality K1 / K1 Max**  
+> 🔗 Torna alla [Home](Home) — Naviga tramite la sidebar a sinistra
+
+
+
 # Accesso SSH alla Creality K1 / K1 Max (con MobaXterm)
 
 Questa guida spiega come accedere alla stampante tramite SSH usando MobaXterm, in modo semplice e veloce.
@@ -75,6 +80,14 @@ ls -la        # mostra file e cartelle
 df -h         # spazio disponibile
 top           # processi attivi
 reboot        # riavvia la stampante
+
+
+
+---
+
+📘 **Guida Premium Creality K1 / K1 Max**  
+✏️ Documentazione aggiornata — Contribuisci tramite GitHub  
+
 
 
 
