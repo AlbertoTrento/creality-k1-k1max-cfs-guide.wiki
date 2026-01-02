@@ -99,3 +99,12 @@ reboot        # riavvia la stampante
 
 
 ---
+
+---
+
+## 📝 Note  
+Assicurati che la stampante sia raggiungibile in rete prima di procedere con l’accesso SSH.
+
+## 🔗 Collegamenti  
+- [Guida Italiana](./Guida-Italiana)
+- [Installazione Helper Script](./Installazione-Helper-Script)
