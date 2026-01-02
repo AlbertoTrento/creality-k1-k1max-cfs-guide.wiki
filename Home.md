@@ -7,7 +7,7 @@ Welcome to the official documentation for Helper Scripts on CFS firmware for Cre
 
 Questa documentazione è divisa in due guide separate:
 
-- 🇮🇹 **Guida Italiana**
-- 🇬🇧 **English Guide**
+- 🇮🇹 [Guida Italiana](./Guida-Italiana)
+- 🇬🇧 [English Guide](./English-Guide)
 
 Usa la sidebar per navigare tra le sezioni.
