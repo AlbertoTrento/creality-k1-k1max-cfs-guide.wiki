@@ -27,7 +27,7 @@ Questa guida spiega come accedere alla stampante tramite SSH usando MobaXterm, i
 - Stampante collegata alla stessa rete del PC  
 - Firmware CFS installato  
 - IP della stampante (lo trovi nel menu di rete della K1/K1 Max)  
-- Programma **MobaXterm** installato sul PC  
+- Programma MobaXterm installato sul PC  
 
 ---
 
@@ -40,9 +40,9 @@ Installa la versione gratuita (Home Edition).
 ---
 
 ## 3. Aprire una sessione SSH
-1. Avvia MobaXterm  
-2. In alto a sinistra clicca su **Session**  
-3. Seleziona **SSH**
+- Avvia MobaXterm  
+- In alto a sinistra clicca su **Session**  
+- Seleziona **SSH**
 
 ---
 
@@ -52,21 +52,22 @@ Nella schermata SSH:
 - Nel campo **Remote host** inserisci l’IP della stampante  
   (esempio: `192.168.1.120`)  
 - Spunta **Specify username**  
-- Nel campo **username** scrivi:
+- Nel campo **username** scrivi: `root`  
+- Clicca **OK**
 
-```text
-root
-Clicca OK.
+---
 
-5. Inserire la password
+## 5. Inserire la password
 Si aprirà una finestra nera (il terminale SSH).
 
-Quando richiesto, inserisci la password:creality_2023
+Quando richiesto, inserisci la password:
+
+```text
+creality_2023
 
 Nota: mentre digiti la password non compare nulla sullo schermo. È normale.
 
 Premi Invio.
----
 
 6. Confermare la chiave SSH
 Se compare una finestra che chiede di accettare la chiave di sicurezza, clicca Yes.
@@ -74,15 +75,6 @@ Se compare una finestra che chiede di accettare la chiave di sicurezza, clicca Y
 7. Accesso completato
 Ora sei collegato alla stampante tramite SSH.
 Puoi eseguire comandi e accedere ai file di sistema.
-
-
-## Comandi utili
-ls -la        # mostra file e cartelle
-df -h         # spazio disponibile
-top           # processi attivi
-reboot        # riavvia la stampante
-
-
 
 ---
 
