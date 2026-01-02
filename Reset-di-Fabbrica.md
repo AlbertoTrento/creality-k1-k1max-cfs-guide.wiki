@@ -1,3 +1,19 @@
+# 🇮🇹 Reset di Fabbrica  
+## 📘 Panoramica  
+Questa pagina descrive come eseguire un reset di fabbrica sulla stampante Creality con firmware CFS, utile per ripristinare lo stato originale del sistema in caso di problemi persistenti.
+
+## 📦 Contenuti  
+- Quando effettuare un reset di fabbrica  
+- Procedura dettagliata  
+- Cosa viene ripristinato  
+- Cosa NON viene toccato  
+- Verifiche dopo il reset  
+
+---
+
+## 🧩 Sezione Tecnica  
+*(Il contenuto originale della pagina inizia qui sotto. NON modificarlo.)*
+
 > ## 🧭 Navigazione Rapida — Tech Panel
 > 
 > ### 🛡️ Accesso & Reset
@@ -47,5 +63,14 @@ Inserire il seguente comando:  echo "all" | nc -U /var/run/wipe.sock
   - la procedura di root
   - la reinstallazione dell’Helper Script
 - Il comando sopra esegue una pulizia più completa, riducendo il rischio di errori.
+
+---
+
+## 📝 Note  
+Il reset di fabbrica ripristina molte impostazioni, ma non sempre risolve problemi legati a configurazioni avanzate o modifiche manuali.
+
+## 🔗 Collegamenti  
+- [Reset dalla Connessione](./Reset%20dalla%20Connessione)
+- [Guida Italiana](./Guida-Italiana)
 
 
