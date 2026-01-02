@@ -1,3 +1,19 @@
+# 🇮🇹 Aggiornamento Firmware  
+## 📘 Panoramica  
+Questa pagina descrive come aggiornare il firmware CFS sulla stampante Creality K1 / K1C / K1 Max, seguendo una procedura chiara e sicura per evitare errori o blocchi del sistema.
+
+## 📦 Contenuti  
+- Quando aggiornare il firmware  
+- Preparazione  
+- Procedura passo passo  
+- Verifiche dopo l’aggiornamento  
+- Problemi comuni e soluzioni  
+
+---
+
+## 🧩 Sezione Tecnica  
+*(Il contenuto originale della pagina inizia qui sotto. NON modificarlo.)*
+
 > ## 🧭 Navigazione Rapida — Tech Panel
 > 
 > ### 🛡️ Accesso & Reset
@@ -58,3 +74,11 @@ Settings → Self-check
 oppure
 
 Collega nuovamente la stampante alla rete ed esegui l’aggiornamento dallo schermo della stampante.
+---
+
+## 📝 Note  
+Durante l’aggiornamento non spegnere la stampante e non interrompere la connessione.
+
+## 🔗 Collegamenti  
+- [Reset di Fabbrica](./Reset%20di%20Fabbrica)
+- [Guida Italiana](./Guida-Italiana)
