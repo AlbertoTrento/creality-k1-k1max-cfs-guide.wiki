@@ -1,3 +1,18 @@
+# 🇮🇹 Reset dalla Connessione  
+## 📘 Panoramica  
+Questa pagina spiega come eseguire un reset della connessione sulla stampante Creality con firmware CFS, utile per risolvere problemi di rete o blocchi temporanei.
+
+## 📦 Contenuti  
+- Quando è necessario il reset  
+- Procedura passo passo  
+- Verifiche dopo il reset  
+- Collegamenti utili  
+
+---
+
+## 🧩 Sezione Tecnica  
+*(Il contenuto originale della pagina inizia qui sotto. NON modificarlo.)*
+
 > ## 🧭 Navigazione Rapida — Tech Panel
 > 
 > ### 🛡️ Accesso & Reset
@@ -36,3 +51,12 @@ ok
 È necessario ricollegare la stampante alla rete dall'interfaccia dello schermo in:
 
 Settings → Network tab
+
+---
+
+## 📝 Note  
+Il reset della connessione non influisce sui dati utente o sulle configurazioni principali.
+
+## 🔗 Collegamenti  
+- [Accesso SSH](./Accesso-SSH)
+- [Guida Italiana](./Guida-Italiana)
