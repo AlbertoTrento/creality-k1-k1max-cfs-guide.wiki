@@ -1,3 +1,21 @@
+# 🇮🇹 Installazione Helper Script  
+## 📘 Panoramica  
+Questa pagina descrive come installare gli Helper Script per firmware CFS sulle stampanti Creality K1 / K1C / K1 Max.  
+Gli Helper Script aggiungono funzionalità avanzate, strumenti diagnostici e procedure automatizzate.
+
+## 📦 Contenuti  
+- Requisiti  
+- Preparazione  
+- Procedura di installazione  
+- Verifica dell’installazione  
+- Aggiornamenti futuri  
+- Problemi comuni  
+
+---
+
+## 🧩 Sezione Tecnica  
+*(Il contenuto originale della pagina inizia qui sotto. NON modificarlo.)*
+
 # 🧩 Installazione Helper Script
 
 ## 🔌 Connessione SSH
@@ -52,3 +70,12 @@ Vedi la sezione **Modifica Data e ora**.
 > ### 🧩 Strumenti
 > 🔲 [[Template-pagina]]  
 > 🔳 [[Header & Footer]]
+---
+
+## 📝 Note  
+Gli Helper Script non modificano il firmware originale, ma aggiungono funzionalità tramite estensioni.
+
+## 🔗 Collegamenti  
+- [Entware](./Entware)
+- [Guida Italiana](./Guida-Italiana)
+
