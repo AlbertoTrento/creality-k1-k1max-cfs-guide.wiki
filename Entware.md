@@ -1,3 +1,21 @@
+# 🇮🇹 Entware  
+## 📘 Panoramica  
+Questa pagina descrive come installare e utilizzare Entware sulla stampante Creality con firmware CFS.  
+Entware permette di aggiungere pacchetti avanzati e strumenti Linux, ampliando le funzionalità del sistema.
+
+## 📦 Contenuti  
+- Cos’è Entware  
+- Requisiti  
+- Procedura di installazione  
+- Gestione dei pacchetti  
+- Rimozione o ripristino  
+- Problemi comuni  
+
+---
+
+## 🧩 Sezione Tecnica  
+*(Il contenuto originale della pagina inizia qui sotto. NON modificarlo.)*
+
 > ## 🧭 Navigazione Rapida — Tech Panel
 > 
 > ### 🛡️ Accesso & Reset
@@ -72,3 +90,12 @@ opkg install git  # (Optional, if git is missing)
 
 
 Ora Git verrà installato e lo script Helper potrà essere clonato da Git sulla tua stampante secondo la Wiki.
+---
+
+## 📝 Note  
+L’installazione di Entware modifica il filesystem della stampante: procedere solo se necessario.
+
+## 🔗 Collegamenti  
+- [Installazione Helper Script](./Installazione%20Helper%20Script)
+- [Guida Italiana](./Guida-Italiana)
+
