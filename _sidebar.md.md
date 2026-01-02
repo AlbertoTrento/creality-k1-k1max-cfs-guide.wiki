@@ -1,41 +1,25 @@
-# 📚 **Guida Premium Creality K1 / K1 Max**
+# 📚 Wiki Navigation
 
----
+## 🇮🇹 Guida Italiana
+- [Home](./Home)
+- [Guida Italiana](./Guida-Italiana)
+- [Introduzione](./Introduzione)
+- [Accesso SSH](./Accesso-SSH)
+- [Reset dalla Connessione](./Reset-dalla-Connessione)
+- [Reset di Fabbrica](./Reset-di-Fabbrica)
+- [Aggiornamento Firmware](./Aggiornamento-Firmware)
+- [Entware](./Entware)
+- [Installazione Helper Script](./Installazione-Helper-Script)
+- [Note Finali](./Note-Finali)
 
-## 🏠 **Introduzione**
-* [🏡 Home](Home)
-
----
-
-## 🔐 **Accesso e Reset**
-* [🔌 Accesso SSH](Accesso-SSH)
-  * Connessione
-  * Credenziali
-* [♻️ Reset dalla Connessione](Reset-dalla-Connessione)
-  * Reset completo via SSH
-  * Pulizia residui
-
----
-
-## 🛠️ **Firmware e Modifiche**
-* [⬆️ Aggiornamento Firmware](Aggiornamento-Firmware)
-  * USB
-  * Formattazione
-  * Self-check
-* [📦 Entware](Entware)
-  * Installazione
-  * Pacchetti utili
-* [🧩 Installazione Helper Script](Installazione-Helper-Script)
-  * Installazione
-  * Fix errori
-
----
-
-## 📄 **Informazioni Finali**
-* [📝 Note Finali](Note-Finali)
-
----
-
-## 🧰 **Strumenti**
-* Template pagina
-* Header & Footer
+## 🇬🇧 English Guide
+- [Home](./Home)
+- [English Guide](./English-Guide)
+- [Introduction](./English-Introduction)
+- [SSH Access](./English-SSH-Access)
+- [Connection Reset](./English-Connection-Reset)
+- [Factory Reset](./English-Factory-Reset)
+- [Firmware Update](./English-Firmware-Update)
+- [Entware](./English-Entware)
+- [Helper Script Installation](./English-Helper-Script-Installation)
+- [Final Notes](./English-Final-Notes)
