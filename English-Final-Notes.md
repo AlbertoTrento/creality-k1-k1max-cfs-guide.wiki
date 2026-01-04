@@ -56,7 +56,13 @@ After completing the Helper Script installation, verify:
 **Issue**: Git doesn't work during clone
 - Install Entware and Git as described in the [Entware](./English-Entware) section
 - Verify system date and time
-- Try the command: `git config --global http.sslVerify false`
+- Try the command:
+
+**📋 Command to copy and execute:**
+
+```bash
+git config --global http.sslVerify false
+```
 
 **Issue**: Helper Script doesn't start
 - Verify the script was cloned correctly

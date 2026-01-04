@@ -48,7 +48,7 @@ Access the printer via SSH.
 
 ## 2. Perform Complete Reset
 
-Enter the following command:
+**📋 Command to copy and execute:**
 
 ```bash
 echo "all" | nc -U /var/run/wipe.sock

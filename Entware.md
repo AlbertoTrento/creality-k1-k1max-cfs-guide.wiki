@@ -71,21 +71,39 @@ Accedi alla stampante tramite SSH.
 
 ### 2. Installa Entware
 
-wget http://bin.entware.net/mipselsf-k3.4/installer/generic.sh  -O - | sh
+**📋 Comando da copiare ed eseguire:**
 
+```bash
+wget http://bin.entware.net/mipselsf-k3.4/installer/generic.sh  -O - | sh
+```
 
 ### 3. Aggiungi Entware al tuo percorso
 
-export PATH=/opt/bin:/opt/sbin:$PATH
+**📋 Comando da copiare ed eseguire:**
 
+```bash
+export PATH=/opt/bin:/opt/sbin:$PATH
+```
 
 ### 4. Aggiorna e installa GIT
 
+**📋 Comando da copiare ed eseguire:**
+
+```bash
 opkg update
+```
 
+**📋 Comando da copiare ed eseguire:**
+
+```bash
 opkg install git-http
+```
 
+**📋 Comando da copiare ed eseguire (opzionale):**
+
+```bash
 opkg install git  # (Optional, if git is missing)
+```
 
 
 Ora Git verrà installato e lo script Helper potrà essere clonato da Git sulla tua stampante secondo la Wiki.

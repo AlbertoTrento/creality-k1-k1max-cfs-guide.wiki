@@ -69,11 +69,15 @@ Access the printer via SSH.
 
 ### 2. Install Entware
 
+**📋 Command to copy and execute:**
+
 ```bash
 wget http://bin.entware.net/mipselsf-k3.4/installer/generic.sh  -O - | sh
 ```
 
 ### 3. Add Entware to your PATH
+
+**📋 Command to copy and execute:**
 
 ```bash
 export PATH=/opt/bin:/opt/sbin:$PATH
@@ -81,11 +85,21 @@ export PATH=/opt/bin:/opt/sbin:$PATH
 
 ### 4. Update and Install GIT
 
+**📋 Command to copy and execute:**
+
 ```bash
 opkg update
+```
 
+**📋 Command to copy and execute:**
+
+```bash
 opkg install git-http
+```
 
+**📋 Command to copy and execute (optional):**
+
+```bash
 opkg install git  # (Optional, if git is missing)
 ```
 

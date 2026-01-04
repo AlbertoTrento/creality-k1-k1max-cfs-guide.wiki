@@ -50,7 +50,11 @@ Accedere alla stampante tramite SSH.
 
 ## 2. Eseguire il reset completo
 
-Inserire il seguente comando:  echo "all" | nc -U /var/run/wipe.sock
+**📋 Comando da copiare ed eseguire:**
+
+```bash
+echo "all" | nc -U /var/run/wipe.sock
+```
 
 
 ---

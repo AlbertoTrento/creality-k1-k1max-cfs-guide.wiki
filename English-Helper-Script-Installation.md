@@ -26,7 +26,7 @@ Connect via SSH.
 
 ## 📥 Install the Script in the `/usr/data` Folder
 
-Enter the following command to install the script in the `usr/data` folder:
+**📋 Command to copy and execute:**
 
 ```bash
 git clone --depth 1 https://github.com/Guilouz/Creality-Helper-Script.git  /usr/data/helper-script
@@ -36,7 +36,7 @@ git clone --depth 1 https://github.com/Guilouz/Creality-Helper-Script.git  /usr/
 
 ## ▶️ Execute the Script
 
-Enter this command to execute the script:
+**📋 Command to copy and execute:**
 
 ```bash
 sh /usr/data/helper-script/helper.sh
@@ -47,6 +47,8 @@ sh /usr/data/helper-script/helper.sh
 ## 🛠 Problems During Repository Clone
 
 If you encounter a problem cloning the Helper Script repository, enter this command before cloning:
+
+**📋 Command to copy and execute:**
 
 ```bash
 git config --global http.sslVerify false
