@@ -36,10 +36,10 @@ Questa pagina descrive come eseguire un reset di fabbrica sulla stampante Creali
 
 
 
-# Reset dalla Connessione – Creality K1 / K1 Max
+# Reset di Fabbrica – Creality K1 / K1 Max
 
-Questa procedura esegue un reset completo tramite SSH, eliminando anche i residui che il normale reset dal display non rimuove.  
-È particolarmente utile prima di eseguire nuovamente il root e reinstallare l’Helper Script, per evitare errori dovuti a file o configurazioni rimaste dal sistema precedente.
+Questa procedura esegue un reset completo di fabbrica tramite SSH, eliminando anche i residui che il normale reset dal display non rimuove.  
+È particolarmente utile prima di eseguire nuovamente il root e reinstallare l'Helper Script, per evitare errori dovuti a file o configurazioni rimaste dal sistema precedente.
 
 ---
 

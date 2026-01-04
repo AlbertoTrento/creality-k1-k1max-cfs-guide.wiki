@@ -35,27 +35,55 @@ Questa pagina spiega come eseguire un reset della connessione sulla stampante Cr
 
 
 
-🔄 Reset della connessione SSH
-🔌 Connessione SSH
-Connettiti a SSH (la guida è disponibile qui).
+🔄 Reset della Connessione di Rete
 
-🧹 Reset completo di fabbrica
-Inserisci il seguente comando per eseguire un reset completo di fabbrica:
+Questa procedura resetta solo la configurazione di rete della stampante, utile per risolvere problemi di connessione senza perdere altre impostazioni.
 
-echo "all" | nc -U /var/run/wipe.sock
+---
 
-Una volta eseguito, appare il messaggio e la stampante si riavvia con le impostazioni ripristinate ai valori predefiniti.
-ok
+## 1. Connettersi a SSH
 
-🌐 Riconnessione alla rete
-È necessario ricollegare la stampante alla rete dall'interfaccia dello schermo in:
+Accedi alla stampante tramite SSH (la guida è disponibile [qui](./Accesso-SSH)).
+
+---
+
+## 2. Reset della Configurazione di Rete
+
+Per resettare solo la configurazione di rete, puoi:
+
+### Opzione A: Reset tramite Interfaccia
+Vai su:
+Settings → Network → Reset Network Settings
+
+### Opzione B: Reset tramite SSH (se disponibile)
+Alcune versioni del firmware permettono di resettare la rete tramite comandi SSH specifici.
+
+---
+
+## 3. Riconnessione alla Rete
+
+Dopo il reset, è necessario ricollegare la stampante alla rete dall'interfaccia dello schermo:
 
 Settings → Network tab
+
+Configura nuovamente:
+- SSID della rete Wi-Fi
+- Password della rete
+- Impostazioni IP (se necessario)
+
+---
+
+## ⚠️ Differenza con Reset di Fabbrica
+
+**Reset dalla Connessione**: Resetta solo le impostazioni di rete  
+**Reset di Fabbrica**: Resetta TUTTE le impostazioni del sistema (più invasivo)
+
+Se hai bisogno di un reset completo, consulta la pagina [Reset di Fabbrica](./Reset-di-Fabbrica).
 
 ---
 
 ## 📝 Note  
-Il reset della connessione non influisce sui dati utente o sulle configurazioni principali.
+Il reset della connessione resetta solo le impostazioni di rete. Non influisce su altre configurazioni, file utente o impostazioni di stampa. Per un reset completo del sistema, consulta [Reset di Fabbrica](./Reset-di-Fabbrica).
 
 ## 🔗 Collegamenti  
 - [Accesso SSH](./Accesso-SSH)

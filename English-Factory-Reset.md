@@ -34,9 +34,9 @@ A factory reset is useful when persistent issues occur or when the system needs 
 > 🔲 [[Template-page]]  
 > 🔳 [[Header & Footer]]
 
-# Connection Reset – Creality K1 / K1 Max
+# Factory Reset – Creality K1 / K1 Max
 
-This procedure performs a complete reset via SSH, also removing residues that the normal display reset does not remove.  
+This procedure performs a complete factory reset via SSH, also removing residues that the normal display reset does not remove.  
 It is particularly useful before re-enabling root and reinstalling the Helper Script, to avoid errors due to files or configurations left from the previous system.
 
 ---
