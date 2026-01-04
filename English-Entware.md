@@ -20,7 +20,6 @@ Entware allows you to add advanced Linux packages and tools, extending the capab
 > 
 > ### 🛡️ Access & Reset
 > 🔷 [[SSH Access]]  
-> 🔶 [[Connection Reset]]  
 > 🔸 [[Factory Reset]]
 > 
 > ### ⚙️ Firmware & Modifications

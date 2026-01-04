@@ -18,7 +18,6 @@ This page explains how to update the CFS firmware on Creality K1 / K1C / K1 Max 
 > 
 > ### 🛡️ Access & Reset
 > 🔷 [[SSH Access]]  
-> 🔶 [[Connection Reset]]  
 > 🔸 [[Factory Reset]]
 > 
 > ### ⚙️ Firmware & Modifications

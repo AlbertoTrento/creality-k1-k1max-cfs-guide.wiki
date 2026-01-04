@@ -14,7 +14,6 @@ Below you will find the main sections of the English documentation:
 
 - [Introduction](./English-Introduction)
 - [SSH Access](./English-SSH-Access)
-- [Connection Reset](./English-Connection-Reset)
 - [Factory Reset](./English-Factory-Reset)
 - [Firmware Update](./English-Firmware-Update)
 - [Entware](./English-Entware)

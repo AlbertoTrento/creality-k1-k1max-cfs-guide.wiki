@@ -17,7 +17,6 @@ This page explains how to access the printer via SSH on CFS firmware, providing 
 > 
 > ### 🛡️ Access & Reset
 > 🔷 [[SSH Access]]  
-> 🔶 [[Connection Reset]]  
 > 🔸 [[Factory Reset]]
 > 
 > ### ⚙️ Firmware & Modifications

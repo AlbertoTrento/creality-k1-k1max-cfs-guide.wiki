@@ -18,7 +18,6 @@ Questa pagina descrive come aggiornare il firmware CFS sulla stampante Creality 
 > 
 > ### 🛡️ Accesso & Reset
 > 🔷 [[Accesso SSH]]  
-> 🔶 [[Reset dalla Connessione]]  
 > 🔸 [[Reset di Fabbrica]]
 > 
 > ### ⚙️ Firmware & Modifiche

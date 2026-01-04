@@ -18,7 +18,6 @@ Questa pagina descrive come eseguire un reset di fabbrica sulla stampante Creali
 > 
 > ### 🛡️ Accesso & Reset
 > 🔷 [[Accesso SSH]]  
-> 🔶 [[Reset dalla Connessione]]  
 > 🔸 [[Reset di Fabbrica]]
 > 
 > ### ⚙️ Firmware & Modifiche
@@ -70,7 +69,6 @@ Inserire il seguente comando:  echo "all" | nc -U /var/run/wipe.sock
 Il reset di fabbrica ripristina molte impostazioni, ma non sempre risolve problemi legati a configurazioni avanzate o modifiche manuali.
 
 ## 🔗 Collegamenti  
-- [Reset dalla Connessione](./Reset%20dalla%20Connessione)
 - [Guida Italiana](./Guida-Italiana)
 
 

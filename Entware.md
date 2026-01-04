@@ -20,7 +20,6 @@ Entware permette di aggiungere pacchetti avanzati e strumenti Linux, ampliando l
 > 
 > ### 🛡️ Accesso & Reset
 > 🔷 [[Accesso SSH]]  
-> 🔶 [[Reset dalla Connessione]]  
 > 🔸 [[Reset di Fabbrica]]
 > 
 > ### ⚙️ Firmware & Modifiche

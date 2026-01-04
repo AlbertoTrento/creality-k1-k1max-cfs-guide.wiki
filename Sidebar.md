@@ -5,7 +5,6 @@
 
 ## 🔐 Accesso e Reset
 - [[Accesso SSH]]
-- [[Reset dalla Connessione]]
 - [[Reset di Fabbrica]]
 
 ## 🔧 Firmware e Modifiche

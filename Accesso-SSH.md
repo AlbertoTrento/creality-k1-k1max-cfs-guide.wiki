@@ -2,7 +2,6 @@
 > 
 > ### 🛡️ Accesso & Reset
 > 🔷 [[Accesso SSH]]  
-> 🔶 [[Reset dalla Connessione]]  
 > 🔸 [[Reset di Fabbrica]]
 > 
 > ### ⚙️ Firmware & Modifiche

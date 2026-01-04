@@ -14,7 +14,6 @@ Di seguito troverai le sezioni principali della documentazione italiana:
 
 - [Introduzione](./Introduzione)
 - [Accesso SSH](./Accesso-SSH)
-- [Reset dalla Connessione](./Reset-dalla-Connessione)
 - [Reset di Fabbrica](./Reset-di-Fabbrica)
 - [Aggiornamento Firmware](./Aggiornamento-Firmware)
 - [Entware](./Entware)

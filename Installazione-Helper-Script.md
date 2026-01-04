@@ -56,7 +56,6 @@ Vedi la sezione **Modifica Data e ora**.
 > 
 > ### 🛡️ Accesso & Reset
 > 🔷 [[Accesso SSH]]  
-> 🔶 [[Reset dalla Connessione]]  
 > 🔸 [[Reset di Fabbrica]]
 > 
 > ### ⚙️ Firmware & Modifiche

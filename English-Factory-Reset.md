@@ -19,7 +19,6 @@ A factory reset is useful when persistent issues occur or when the system needs 
 > 
 > ### 🛡️ Access & Reset
 > 🔷 [[SSH Access]]  
-> 🔶 [[Connection Reset]]  
 > 🔸 [[Factory Reset]]
 > 
 > ### ⚙️ Firmware & Modifications
@@ -71,5 +70,4 @@ echo "all" | nc -U /var/run/wipe.sock
 A factory reset restores many system components, but it may not fix issues caused by advanced configurations or manual modifications.
 
 ## 🔗 Links  
-- [Connection Reset](./English%20Connection%20Reset)
 - [English Guide](./English-Guide)

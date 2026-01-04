@@ -59,7 +59,6 @@ See the **Modify Date and Time** section.
 > 
 > ### 🛡️ Access & Reset
 > 🔷 [[SSH Access]]  
-> 🔶 [[Connection Reset]]  
 > 🔸 [[Factory Reset]]
 > 
 > ### ⚙️ Firmware & Modifications
