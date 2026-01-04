@@ -13,7 +13,57 @@ A factory reset is useful when persistent issues occur or when the system needs 
 ---
 
 ## 🧩 Technical Section  
-(Here you can add the English version of your technical content from the Italian page.)
+*(The original page content starts below. DO NOT modify it.)*
+
+> ## 🧭 Quick Navigation — Tech Panel
+> 
+> ### 🛡️ Access & Reset
+> 🔷 [[SSH Access]]  
+> 🔶 [[Connection Reset]]  
+> 🔸 [[Factory Reset]]
+> 
+> ### ⚙️ Firmware & Modifications
+> 🟣 [[Firmware Update]]  
+> 🟤 [[Entware]]  
+> 🟡 [[Helper Script Installation]]
+> 
+> ### 📘 Final Info
+> 🔳 [[Final Notes]]
+> 
+> ### 🧩 Tools
+> 🔲 [[Template-page]]  
+> 🔳 [[Header & Footer]]
+
+# Connection Reset – Creality K1 / K1 Max
+
+This procedure performs a complete reset via SSH, also removing residues that the normal display reset does not remove.  
+It is particularly useful before re-enabling root and reinstalling the Helper Script, to avoid errors due to files or configurations left from the previous system.
+
+---
+
+## 1. Connect via SSH
+
+Access the printer via SSH.
+
+---
+
+## 2. Perform Complete Reset
+
+Enter the following command:
+
+```bash
+echo "all" | nc -U /var/run/wipe.sock
+```
+
+---
+
+## 3. Why Use This Reset
+
+- The display reset works, but may leave some residues in the system.
+- These residues can cause problems during:
+  - the root procedure
+  - Helper Script reinstallation
+- The command above performs a more complete cleanup, reducing the risk of errors.
 
 ---
 

@@ -14,7 +14,83 @@ Entware allows you to add advanced Linux packages and tools, extending the capab
 ---
 
 ## 🧩 Technical Section  
-(Here you can add the English version of your technical content from the Italian page.)
+*(The original page content starts below. DO NOT modify it.)*
+
+> ## 🧭 Quick Navigation — Tech Panel
+> 
+> ### 🛡️ Access & Reset
+> 🔷 [[SSH Access]]  
+> 🔶 [[Connection Reset]]  
+> 🔸 [[Factory Reset]]
+> 
+> ### ⚙️ Firmware & Modifications
+> 🟣 [[Firmware Update]]  
+> 🟤 [[Entware]]  
+> 🟡 [[Helper Script Installation]]
+> 
+> ### 📘 Final Info
+> 🔳 [[Final Notes]]
+> 
+> ### 🧩 Tools
+> 🔲 [[Template-page]]  
+> 🔳 [[Header & Footer]]
+
+# 📦 Entware
+
+## 🔐 Restore Root Access Rights
+
+First of all, after reset and update, you need to restore root access rights to the printer.
+
+On the screen interface, go to:
+
+Settings → Root account information
+
+Carefully review the disclaimer, check the agreement box, wait 30 seconds, and click the button:
+
+OK
+
+Root access is now enabled, you can click the button:
+
+OK
+
+Now you can connect via SSH (the guide is available here) with:
+
+User: root  
+Password: creality_2023
+
+---
+
+## 🛠 Manual Git Installation
+
+Git appears to be broken on the CFS upgrade kit firmware for the K1 series and consequently you will need to install it manually as follows…
+
+### 1. SSH into the machine
+
+Access the printer via SSH.
+
+### 2. Install Entware
+
+```bash
+wget http://bin.entware.net/mipselsf-k3.4/installer/generic.sh  -O - | sh
+```
+
+### 3. Add Entware to your PATH
+
+```bash
+export PATH=/opt/bin:/opt/sbin:$PATH
+```
+
+### 4. Update and Install GIT
+
+```bash
+opkg update
+
+opkg install git-http
+
+opkg install git  # (Optional, if git is missing)
+```
+
+Now Git will be installed and the Helper script can be cloned from Git on your printer according to the Wiki.
 
 ---
 
